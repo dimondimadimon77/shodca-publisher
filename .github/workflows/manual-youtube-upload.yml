@@ -45,5 +45,14 @@ jobs:
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          PYTHONPATH: src
+          DRIVE_FILE_ID: ${{ inputs.drive_file_id }}
+          VIDEO_TITLE: ${{ inputs.title }}
+          VIDEO_DESCRIPTION: ${{ inputs.description }}
+          VIDEO_TAGS: ${{ inputs.tags }}
         run: |
-          python -m src.shodca_publisher.manual_upload             --drive-file-id "${{ inputs.drive_file_id }}"             --title "${{ inputs.title }}"             --description "${{ inputs.description }}"             --tags "${{ inputs.tags }}"
+          python -m shodca_publisher.manual_upload \
+            --drive-file-id "$DRIVE_FILE_ID" \
+            --title "$VIDEO_TITLE" \
+            --description "$VIDEO_DESCRIPTION" \
+            --tags "$VIDEO_TAGS"
