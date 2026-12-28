@@ -1,0 +1,49 @@
+name: Manual YouTube upload (private)
+
+on:
+  workflow_dispatch:
+    inputs:
+      drive_file_id:
+        description: Google Drive file ID (uploaded with scripts/drive_upload.py)
+        required: true
+        type: string
+      title:
+        description: YouTube title (1–100 characters)
+        required: true
+        type: string
+      description:
+        description: YouTube description
+        required: false
+        type: string
+      tags:
+        description: Comma-separated tags
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: shodca-manual-youtube-upload
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Upload privately and verify processing
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+        run: |
+          python -m src.shodca_publisher.manual_upload             --drive-file-id "${{ inputs.drive_file_id }}"             --title "${{ inputs.title }}"             --description "${{ inputs.description }}"             --tags "${{ inputs.tags }}"
