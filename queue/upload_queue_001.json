@@ -24,7 +24,10 @@
       "status": "awaiting_render",
       "video_file": null,
       "scheduled_at": null,
-      "upload_status": "not_queued_missing_video_asset"
+      "upload_status": "not_queued_missing_video_asset",
+      "production_status": "storyboard_ready",
+      "voiceover_status": "script_ready",
+      "render_status": "not_rendered"
     },
     {
       "id": "SHODCA-001-02",
@@ -34,7 +37,10 @@
       "status": "awaiting_render",
       "video_file": null,
       "scheduled_at": null,
-      "upload_status": "not_queued_missing_video_asset"
+      "upload_status": "not_queued_missing_video_asset",
+      "production_status": "storyboard_ready",
+      "voiceover_status": "script_ready",
+      "render_status": "not_rendered"
     },
     {
       "id": "SHODCA-001-03",
@@ -44,7 +50,10 @@
       "status": "awaiting_render",
       "video_file": null,
       "scheduled_at": null,
-      "upload_status": "not_queued_missing_video_asset"
+      "upload_status": "not_queued_missing_video_asset",
+      "production_status": "storyboard_ready",
+      "voiceover_status": "script_ready",
+      "render_status": "not_rendered"
     },
     {
       "id": "SHODCA-001-04",
@@ -54,7 +63,10 @@
       "status": "awaiting_render",
       "video_file": null,
       "scheduled_at": null,
-      "upload_status": "not_queued_missing_video_asset"
+      "upload_status": "not_queued_missing_video_asset",
+      "production_status": "storyboard_ready",
+      "voiceover_status": "script_ready",
+      "render_status": "not_rendered"
     },
     {
       "id": "SHODCA-001-05",
@@ -64,7 +76,10 @@
       "status": "awaiting_render",
       "video_file": null,
       "scheduled_at": null,
-      "upload_status": "not_queued_missing_video_asset"
+      "upload_status": "not_queued_missing_video_asset",
+      "production_status": "storyboard_ready",
+      "voiceover_status": "script_ready",
+      "render_status": "not_rendered"
     },
     {
       "id": "SHODCA-001-06",
@@ -74,7 +89,10 @@
       "status": "awaiting_render",
       "video_file": null,
       "scheduled_at": null,
-      "upload_status": "not_queued_missing_video_asset"
+      "upload_status": "not_queued_missing_video_asset",
+      "production_status": "storyboard_ready",
+      "voiceover_status": "script_ready",
+      "render_status": "not_rendered"
     },
     {
       "id": "SHODCA-001-07",
@@ -84,7 +102,10 @@
       "status": "awaiting_render",
       "video_file": null,
       "scheduled_at": null,
-      "upload_status": "not_queued_missing_video_asset"
+      "upload_status": "not_queued_missing_video_asset",
+      "production_status": "storyboard_ready",
+      "voiceover_status": "script_ready",
+      "render_status": "not_rendered"
     },
     {
       "id": "SHODCA-001-08",
@@ -94,7 +115,10 @@
       "status": "awaiting_render",
       "video_file": null,
       "scheduled_at": null,
-      "upload_status": "not_queued_missing_video_asset"
+      "upload_status": "not_queued_missing_video_asset",
+      "production_status": "storyboard_ready",
+      "voiceover_status": "script_ready",
+      "render_status": "not_rendered"
     },
     {
       "id": "SHODCA-001-09",
@@ -104,7 +128,10 @@
       "status": "awaiting_render",
       "video_file": null,
       "scheduled_at": null,
-      "upload_status": "not_queued_missing_video_asset"
+      "upload_status": "not_queued_missing_video_asset",
+      "production_status": "storyboard_ready",
+      "voiceover_status": "script_ready",
+      "render_status": "not_rendered"
     },
     {
       "id": "SHODCA-001-10",
@@ -114,7 +141,10 @@
       "status": "awaiting_render",
       "video_file": null,
       "scheduled_at": null,
-      "upload_status": "not_queued_missing_video_asset"
+      "upload_status": "not_queued_missing_video_asset",
+      "production_status": "storyboard_ready",
+      "voiceover_status": "script_ready",
+      "render_status": "not_rendered"
     },
     {
       "id": "SHODCA-001-11",
@@ -124,7 +154,10 @@
       "status": "awaiting_render",
       "video_file": null,
       "scheduled_at": null,
-      "upload_status": "not_queued_missing_video_asset"
+      "upload_status": "not_queued_missing_video_asset",
+      "production_status": "storyboard_ready",
+      "voiceover_status": "script_ready",
+      "render_status": "not_rendered"
     },
     {
       "id": "SHODCA-001-12",
@@ -134,7 +167,15 @@
       "status": "awaiting_render",
       "video_file": null,
       "scheduled_at": null,
-      "upload_status": "not_queued_missing_video_asset"
+      "upload_status": "not_queued_missing_video_asset",
+      "production_status": "storyboard_ready",
+      "voiceover_status": "script_ready",
+      "render_status": "not_rendered"
     }
-  ]
+  ],
+  "production_assets": {
+    "storyboard": "production/shorts_batch_001_storyboards.md",
+    "voiceover_json": "production/shorts_batch_001_voiceover.json",
+    "youtube_metadata": "publishing/shorts_batch_001_youtube_metadata.csv"
+  }
 }
