@@ -1,0 +1,140 @@
+{
+  "batch_id": "shodca-shorts-001",
+  "created_date": "2026-12-28",
+  "timezone": "Europe/Moscow",
+  "target_per_day": 12,
+  "interval_hours": 2,
+  "platforms": {
+    "youtube_shorts": {
+      "enabled": true,
+      "description_link": true
+    },
+    "tiktok": {
+      "enabled": true,
+      "description_link": false,
+      "on_screen_link": true
+    }
+  },
+  "items": [
+    {
+      "id": "SHODCA-001-01",
+      "sequence": 1,
+      "script_file": "content/shorts_batch_001.md",
+      "script_section": "01",
+      "status": "awaiting_render",
+      "video_file": null,
+      "scheduled_at": null,
+      "upload_status": "not_queued_missing_video_asset"
+    },
+    {
+      "id": "SHODCA-001-02",
+      "sequence": 2,
+      "script_file": "content/shorts_batch_001.md",
+      "script_section": "02",
+      "status": "awaiting_render",
+      "video_file": null,
+      "scheduled_at": null,
+      "upload_status": "not_queued_missing_video_asset"
+    },
+    {
+      "id": "SHODCA-001-03",
+      "sequence": 3,
+      "script_file": "content/shorts_batch_001.md",
+      "script_section": "03",
+      "status": "awaiting_render",
+      "video_file": null,
+      "scheduled_at": null,
+      "upload_status": "not_queued_missing_video_asset"
+    },
+    {
+      "id": "SHODCA-001-04",
+      "sequence": 4,
+      "script_file": "content/shorts_batch_001.md",
+      "script_section": "04",
+      "status": "awaiting_render",
+      "video_file": null,
+      "scheduled_at": null,
+      "upload_status": "not_queued_missing_video_asset"
+    },
+    {
+      "id": "SHODCA-001-05",
+      "sequence": 5,
+      "script_file": "content/shorts_batch_001.md",
+      "script_section": "05",
+      "status": "awaiting_render",
+      "video_file": null,
+      "scheduled_at": null,
+      "upload_status": "not_queued_missing_video_asset"
+    },
+    {
+      "id": "SHODCA-001-06",
+      "sequence": 6,
+      "script_file": "content/shorts_batch_001.md",
+      "script_section": "06",
+      "status": "awaiting_render",
+      "video_file": null,
+      "scheduled_at": null,
+      "upload_status": "not_queued_missing_video_asset"
+    },
+    {
+      "id": "SHODCA-001-07",
+      "sequence": 7,
+      "script_file": "content/shorts_batch_001.md",
+      "script_section": "07",
+      "status": "awaiting_render",
+      "video_file": null,
+      "scheduled_at": null,
+      "upload_status": "not_queued_missing_video_asset"
+    },
+    {
+      "id": "SHODCA-001-08",
+      "sequence": 8,
+      "script_file": "content/shorts_batch_001.md",
+      "script_section": "08",
+      "status": "awaiting_render",
+      "video_file": null,
+      "scheduled_at": null,
+      "upload_status": "not_queued_missing_video_asset"
+    },
+    {
+      "id": "SHODCA-001-09",
+      "sequence": 9,
+      "script_file": "content/shorts_batch_001.md",
+      "script_section": "09",
+      "status": "awaiting_render",
+      "video_file": null,
+      "scheduled_at": null,
+      "upload_status": "not_queued_missing_video_asset"
+    },
+    {
+      "id": "SHODCA-001-10",
+      "sequence": 10,
+      "script_file": "content/shorts_batch_001.md",
+      "script_section": "10",
+      "status": "awaiting_render",
+      "video_file": null,
+      "scheduled_at": null,
+      "upload_status": "not_queued_missing_video_asset"
+    },
+    {
+      "id": "SHODCA-001-11",
+      "sequence": 11,
+      "script_file": "content/shorts_batch_001.md",
+      "script_section": "11",
+      "status": "awaiting_render",
+      "video_file": null,
+      "scheduled_at": null,
+      "upload_status": "not_queued_missing_video_asset"
+    },
+    {
+      "id": "SHODCA-001-12",
+      "sequence": 12,
+      "script_file": "content/shorts_batch_001.md",
+      "script_section": "12",
+      "status": "awaiting_render",
+      "video_file": null,
+      "scheduled_at": null,
+      "upload_status": "not_queued_missing_video_asset"
+    }
+  ]
+}
